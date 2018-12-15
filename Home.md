@@ -13,7 +13,7 @@ Index:
   * [Utilisateur](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Installation:-Utilisateur)
   * [Développeur](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Installation:-Développeur)
 * [Manuel d'utilisation](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Manuel-d'utilisation)
-* Architecture du projet
+* [Architecture du projet](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Architecture-du-projet)
 * [Précisions et conseils techniques](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Précisions-et-conseils-techniques)
 * [Bugs et TODO list](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Bugs-et-TODO-list)
 * Conseils pour une continuation du projet
