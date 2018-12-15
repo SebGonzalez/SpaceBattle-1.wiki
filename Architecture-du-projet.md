@@ -26,7 +26,7 @@ Le code est décomposé en quatre parties principales :
   Gère les instances des différents éléments en jeu (bonus, missiles, joueurs, drapeaux)
 
 ### Organisation d'une partie
-![oui](https://image.noelshack.com/fichiers/2018/50/6/1544894846-oui.png)
+![](https://nsa39.casimages.com/img/2018/12/15/mini_181215063035618028.png)
 ### Mode de jeu
 
 Les modes de jeu sont organisés de la façon suivante : 
