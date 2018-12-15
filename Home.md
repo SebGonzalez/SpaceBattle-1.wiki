@@ -16,4 +16,4 @@ Index:
 * [Architecture du projet](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Architecture-du-projet)
 * [Précisions et conseils techniques](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Précisions-et-conseils-techniques)
 * [Bugs et TODO list](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Bugs-et-TODO-list)
-* Conseils pour une continuation du projet
+* [Conseils pour une continuation du projet](https://github.com/SebGonzalez/SpaceBattle-1/wiki/Conseils-pour-une-continuation-du-projet)
