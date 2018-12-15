@@ -1,7 +1,7 @@
 # Installation: Utilisateur
 
 Sur l’onglet “releases” du GitHub, téléchargez les exécutables SpaceBattle_Serveur.jar et SpaceBattle.jar.  
-https://github.com/SebGonzalez/SpaceBattle/releases  
+https://github.com/SebGonzalez/SpaceBattle-1/releases
 
 * Lancez, vous ou un autre joueur, le serveur.  
 * Pour le réseau local, le client se connecte automatiquement au serveur en localhost.  
