@@ -27,7 +27,7 @@ Le code est décomposé en quatre parties principales :
 
 ### Organisation d'une partie
 
-![](https://image.noelshack.com/fichiers/2018/50/6/1544894355-oui.png)
+![test](https://image.noelshack.com/fichiers/2018/50/6/1544894355-oui.png)
 ### Mode de jeu
 
 Les modes de jeu sont organisés de la façon suivante : 
