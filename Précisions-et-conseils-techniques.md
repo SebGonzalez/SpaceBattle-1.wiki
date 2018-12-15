@@ -2,7 +2,7 @@
 
 Avant de lire ce qui suit il est conseillé d'aller voir la partie Architecture du wiki afin de mieux comprendre.
 
-##Ajout de nouveaux mode de jeu
+## Ajout de nouveaux mode de jeu
 
 Pour ajouter un nouveau mode de jeu ayant des fonctionnalités différentes il suffit de créer une nouvelle classe héritant de "GestionnairePartie". Celle-ci définit déjà les méthode "render" permettant d'afficher les éléments et la méthode update permettant de les mettre à jour.
 Deux exemples sont présent avec la classe "GestionnairePartieCapture" pour le mode capture de drapeau et la classe "GestionnairePartieCourse" pour le mode grand-prix.
