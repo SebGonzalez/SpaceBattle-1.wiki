@@ -10,8 +10,10 @@ Deux exemples sont présent avec la classe "GestionnairePartieCapture" pour le m
 ## Erreur courante niveau réseau
 
 A chaque fois qu'une classe est sérialisé puis envoyé entre le serveur et le client il faut enregistrer cette classe.
-Pour cela dans la classe Serveur il faut ajouté : server.getKryo().register(VotreClass.class);
-Et dans la classe ConnectionClient : client.getKryo().register(VotreClass.class);
+Pour cela dans la classe Serveur il faut ajouté : 
+server.getKryo().register(VotreClass.class);
+Et dans la classe ConnectionClient : 
+client.getKryo().register(VotreClass.class);
 A la suite de ceux déjà existant.
 
 ## Créer de nouvelles maps
