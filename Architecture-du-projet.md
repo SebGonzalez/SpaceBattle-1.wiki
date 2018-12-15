@@ -12,7 +12,7 @@ Le code est décomposé en quatre parties principales :
   Toute les ressources du projet, organisées selon type et usage
 
 * **server**  
-  Le serveur, qui gère les parties, les joueurs, les bonus et communiques avec les clients
+  Le serveur, qui gère les parties, les joueurs, les bonus et communique avec les clients
 
 ### Package client
 
