@@ -31,5 +31,5 @@ Dans la même fenêtre, allez dans l'onglet Source, développez SpaceBattle/src,
 
     Quelques liens ci-dessous pour apprendre à utiliser la librairie Slick2D
     
-`http://www.shionn.org/tutoriels-slick-2d
-http://slick.ninjacave.com/javadoc/`
+`http://www.shionn.org/tutoriels-slick-2d`
+`http://slick.ninjacave.com/javadoc/`
