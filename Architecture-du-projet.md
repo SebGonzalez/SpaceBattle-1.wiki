@@ -1,4 +1,4 @@
-# Architecture du projet
+### Dossier de travail
 
 Organisation du code et description rapide des packages:
 
