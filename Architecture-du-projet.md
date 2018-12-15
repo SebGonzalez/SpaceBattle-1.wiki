@@ -25,6 +25,10 @@ Le code est décomposé en quatre parties principales :
 * **client.Model**  
   Gère les instances des différents éléments en jeu (bonus, missiles, joueurs, drapeaux)
 
+### Explications des différentes classes
+
+La javadoc est présente pour chaque classes et chaque méthodes.
+
 ### Organisation d'une partie
 
 ![](https://nsa39.casimages.com/img/2018/12/15/181215063217895371.png)
