@@ -26,7 +26,7 @@ Le code est décomposé en quatre parties principales :
   Gère les instances des différents éléments en jeu (bonus, missiles, joueurs, drapeaux)
 
 ### Organisation d'une partie
-![](https://nsa39.casimages.com/img/2018/12/15/181215063217895371.png)
-### Mode de jeu
 
-Les modes de jeu sont organisés de la façon suivante : 
+![](https://nsa39.casimages.com/img/2018/12/15/181215063217895371.png)
+
+Au début de chaque partie une instance de gestionnairePartie est créée et utilise les classes listées sur l'image ci-dessous.
