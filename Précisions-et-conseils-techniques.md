@@ -1,5 +1,19 @@
 # Précisions et conseils techniques
 
+Avant de lire ce qui suit il est conseillé d'aller voir la partie Architecture du wiki afin de mieux comprendre.
+
+##Ajout de nouveaux mode de jeu
+
+Pour ajouter un nouveau mode de jeu ayant des fonctionnalités différentes il suffit de créer une nouvelle classe héritant de "GestionnairePartie". Celle-ci définit déjà les méthode "render" permettant d'afficher les éléments et la méthode update permettant de les mettre à jour.
+Deux exemples sont présent avec la classe "GestionnairePartieCapture" pour le mode capture de drapeau et la classe "GestionnairePartieCourse" pour le mode grand-prix.
+
+## Erreur courante niveau réseau
+
+A chaque fois qu'une classe est sérialisé puis envoyé entre le serveur et le client il faut enregistrer cette classe.
+Pour cela dans la classe Serveur il faut ajouté : server.getKryo().register(VotreClass.class);
+Et dans la classe ConnectionClient : client.getKryo().register(VotreClass.class);
+A la suite de ceux déjà existant.
+
 ## Créer de nouvelles maps
 
 Les maps sont créées avec le logiciel Tiled (gratuit).  
