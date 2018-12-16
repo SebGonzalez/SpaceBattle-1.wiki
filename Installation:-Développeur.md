@@ -38,6 +38,7 @@ Erreur courante au lancement du client :
 
 Cela signifie que les native ne sont pas bien configurer.
 
+
     Quelques liens ci-dessous pour apprendre à utiliser la librairie Slick2D
     
 `http://www.shionn.org/tutoriels-slick-2d`
