@@ -30,7 +30,6 @@ Le code est décomposé en quatre parties principales :
 La javadoc est présente pour chaque classes et chaque méthodes.
 Voici le diagramme UML complet : 
 
-![uml](https://nsa39.casimages.com/img/2018/12/16/181216112517254650.png)
 ![uml](https://nsa39.casimages.com/img/2018/12/16/181216112944192112.png)
 
 ### Organisation d'une partie
