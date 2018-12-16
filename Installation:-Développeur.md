@@ -29,6 +29,9 @@ Dans la même fenêtre, allez dans l'onglet Source, développez SpaceBattle/src,
 
 ![eclipse_2018-12-11_23-38-05](https://user-images.githubusercontent.com/25391036/49835433-763aea00-fd9f-11e8-8058-ad8d8419bd6a.png)
 
+La classe principale du client se trouve dans client/Game.java
+La classe principale du serveur se trouve dans serveur/Serveur.java
+
     Quelques liens ci-dessous pour apprendre à utiliser la librairie Slick2D
     
 `http://www.shionn.org/tutoriels-slick-2d`
