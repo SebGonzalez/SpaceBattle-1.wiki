@@ -36,3 +36,7 @@ La javadoc est présente pour chaque classes et chaque méthodes.
 Au début de chaque partie une instance de gestionnairePartie est créée et utilise les classes listées sur l'image ci-dessous. Ainsi nous n'avons pas besoin de créer chaque instance nécessaire à notre partie à chaque fois. Chaque gestionnaire va s'occuper de la création de ces derniers et de leurs utilisations (mise à jour, affichage etc).
 Par exemple pour l'affichage nous appelons la méthode render de notre GestionnairePartie qui va ensuite appelé la méthode render de chaque gestionnaire qui vont à leurs tour appeler les méthodes render de chaque objet. Ainsi une modification sur l'affichage d'un objet se répercute tout en haut de l'arborescence.
 Il en est de même avec la mise à jour grâce à la méthode update.
+
+### Organisation IHM
+
+![](https://nsa39.casimages.com/img/2018/12/16/181216095907794477.png)
