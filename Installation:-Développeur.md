@@ -17,7 +17,7 @@ Télécharger les archives des libraires et natifs.
 
 Extraire l'archive, puis copier les dossiers "lib" et "native" dans le répertoire du projet.
 
-Ouvrir le projet avec Eclipse. Clic droit -> Properties -> Java Build Path -> Libraries -> Add External JARs
+Ouvrir le projet avec Eclipse. Clic droit -> Properties -> Java Build Path -> Libraries -> Add External JARs.
     Sélectionnez tout les JARs contenus dans le dossier "lib".
     
 ![capture d ecran 21](https://user-images.githubusercontent.com/43208062/47381708-f24e7500-d700-11e8-887a-da26980828c0.png)
