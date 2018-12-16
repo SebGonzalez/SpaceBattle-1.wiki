@@ -2,6 +2,17 @@
 
 Avant de lire ce qui suit il est conseillé d'aller voir la partie Architecture du wiki afin de mieux comprendre.
 
+## Création de nouveaux menus
+
+Pour créer une nouvelle fenêtre et plus précisément un nouveau menu, créez une nouvelle classe héritant de BasicGameState, un constructeur vide prenant en paramètre int state (son id d'état) et modifiez int getID() pour retourner l'état correspondant à la nouvelle fenêtre. Il faut ensuite créer une nouvelle variable dans Game correspondant à l'état, et ajouter cet état dans la fonction initStatesList.
+
+Les fenêtres déjà existantes devraient donner un bon exemple pour en créer de nouvelles. 
+
+Conseils supplémentaires:
+Utiliser la variable delta dans update pour limiter le nombre d'interactions avec un bouton, sans cela un simple clic à vitesse humaine peut correspondre à une dizaine de clics reçu, étant donné qu'il enregistre chaque tick avec le bouton de la souris enfoncé.
+Mettre à jour resX et resY dans render pour adaptabilité de l'interface aux changements de résolution (couplé au fait de toujours utiliser des fractions de resX et resY pour toute les coordonnées des éléments du menu)
+Pour garder les éléments du menu de façon ordonnée (ne pas se chevaucher par exemple) lors du changement de résolution, pour des éléments arrangés verticalement par exemple, garder la même fraction de resY pour chaque élément, et incrémenter juste cette dernière (par exemple: resY/3 + 70 pour le premier élément, resY/3 + 130 pour le deuxième, resY/3 + 190 pour le troisième...etc).
+
 ## Ajout de nouveaux mode de jeu
 
 Pour ajouter un nouveau mode de jeu ayant des fonctionnalités différentes il suffit de créer une nouvelle classe héritant de "GestionnairePartie". Celle-ci définit déjà les méthode "render" permettant d'afficher les éléments et la méthode update permettant de les mettre à jour.
