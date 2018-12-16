@@ -11,7 +11,7 @@ Un tutoriel très bien expliqué sur slick2D en français est disponible à cett
 
 http://www.shionn.org/tutoriels-slick-2d
 
-Pour kryonet le projet sur ghitub contient un readme très bien détaillé qui nous a permis d'utiliser à lui seul d'effectuer la partie réseau de SpaceBattle : 
+Pour kryonet le projet sur ghitub contient un readme très bien détaillé qui nous a permis à lui seul d'effectuer la partie réseau de SpaceBattle : 
 
 https://github.com/EsotericSoftware/kryonet
 
