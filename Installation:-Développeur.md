@@ -32,6 +32,12 @@ Dans la même fenêtre, allez dans l'onglet Source, développez SpaceBattle/src,
 La classe principale du client se trouve dans client/Game.java
 La classe principale du serveur se trouve dans serveur/Serveur.java
 
+Erreur courante au lancement du client : 
+
+Exception in thread "main" java.lang.UnsatisfiedLinkError: no lwjgl64 in java.library.path
+
+Cela signifie que les native ne sont pas bien configurer.
+
     Quelques liens ci-dessous pour apprendre à utiliser la librairie Slick2D
     
 `http://www.shionn.org/tutoriels-slick-2d`
